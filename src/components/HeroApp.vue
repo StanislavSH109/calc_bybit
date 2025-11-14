@@ -1,9 +1,10 @@
 <template>
-  <div class="flex border-2 border-green-950 rounded-2xl p-8 shadow-xl shadow-green-400 cursor-pointer">
+  <div class="flex border-2 border-green-950 rounded-xl p-8 shadow-[0_0_20px_0] shadow-green-400 cursor-pointer">
     <form class="flex flex-col gap-5" @submit.prevent>
       <div class="flex flex-col gap-4">
         <label class="text-2xl text-white">Тип сделки:</label>
-        <select v-model="side" class="border-2 border-indigo-900 text-white p-1 rounded-md bg-transparent">
+        <select v-model="side"
+          class="bg-gray-800 text-white p-2 rounded-xl border border-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all duration-200">
           <option value="long">Long</option>
           <option value="short">Short</option>
         </select>
